@@ -1,0 +1,18 @@
+name: thesis-agent
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - streamlit>=1.41,<2
+  - blast
+  - pip:
+      - primer3-py>=2.0
+      - langgraph>=1.0
+      - langchain-core>=1.0
+      - langchain-openai>=1.0
+      - langchain-deepseek>=1.0
+      - pydantic>=2.7
+      - python-dotenv>=1.0

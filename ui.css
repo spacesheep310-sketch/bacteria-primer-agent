@@ -1,0 +1,417 @@
+:root {
+  --brand: #1E4E8C;
+  --brand-dark: #163B6B;
+  --brand-soft: #F2F6FB;
+  --brand-card: #F7FAFD;
+  --brand-border: #C8D8EC;
+  --ink: #222222;
+  --muted: #5A6776;
+  --line: #DCE4EE;
+}
+
+.stApp {
+  background: #ffffff;
+  color: var(--ink);
+  font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif;
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1080px;
+  padding: 2rem 2rem 3rem;
+}
+
+header[data-testid="stHeader"] {
+  background: #ffffff;
+}
+
+h1, h2, h3 {
+  color: var(--ink);
+  letter-spacing: 0;
+}
+
+/* 顶部蓝色长方形白字主标题栏 */
+.title-banner {
+  background: var(--brand);
+  border-radius: 4px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.title-banner h1 {
+  font-family: "Microsoft YaHei", "Noto Sans CJK SC", "PingFang SC", sans-serif;
+  font-size: 1.52rem;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #ffffff !important;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+
+/* 双标签页（Tab 1 / Tab 2）极简蓝白下划线样式 */
+[data-testid="stTabs"] [data-baseweb="tab-list"] {
+  gap: 1.75rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0;
+}
+
+[data-testid="stTabs"] button[data-baseweb="tab"] {
+  font-size: 0.93rem;
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.55rem 0.15rem 0.7rem;
+  background: transparent;
+}
+
+[data-testid="stTabs"] button[data-baseweb="tab"][aria-selected="true"] {
+  color: var(--brand);
+  font-weight: 600;
+}
+
+[data-testid="stTabs"] [data-baseweb="tab-highlight"] {
+  background-color: var(--brand) !important;
+  height: 2px !important;
+}
+
+/* 手动流程横条 */
+.flow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0.4rem 0 0.7rem;
+  color: #94A3B8;
+  font-size: 0.81rem;
+}
+
+.flow span {
+  background: transparent;
+  padding: 0.15rem 0;
+  color: var(--brand);
+  font-weight: 500;
+}
+
+/* 节点头部与卡片容器 */
+.nodehead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0.1rem 0 0.85rem;
+}
+
+.nodeindex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  background: var(--brand-soft);
+  border: 1px solid var(--brand-border);
+  color: var(--brand);
+  border-radius: 2px;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.nodehead h2 {
+  font-size: 1.06rem;
+  margin: 0;
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.nodehead p {
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin: 0.12rem 0 0;
+  line-height: 1.5;
+}
+
+div[class*="st-key-node_"],
+div[class*="st-key-ag_card_"] {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 1.25rem 1.35rem;
+  box-shadow: none;
+  margin-bottom: 1rem;
+}
+
+div[class*="st-key-ag_json_box"] {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+
+div[class*="st-key-ag_report_box"] {
+  background: var(--brand-card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--brand);
+  border-radius: 3px;
+  padding: 1.2rem 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.json-header {
+  background: var(--brand-soft);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.65rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.badge-ok {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--brand);
+  background: #ffffff;
+  border: 1px solid var(--brand-border);
+  border-radius: 3px;
+  padding: 0.1rem 0.5rem;
+}
+
+.badge-err {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #991B1B;
+  background: #FDF6F6;
+  border: 1px solid #EED3D3;
+  border-radius: 3px;
+  padding: 0.1rem 0.5rem;
+}
+
+/* 7 节点横向状态条 */
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0.5rem 0 0.9rem;
+}
+
+.step-card {
+  border-radius: 3px;
+  padding: 0.5rem 0.6rem;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  border: 1px solid #E6ECF3;
+  background: #FAFBFD;
+  color: #64748B;
+}
+
+.step-card.done, .step-card.reused {
+  border-color: var(--brand-border);
+  background: var(--brand-card);
+  color: var(--brand);
+}
+
+.step-card.running {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.step-card.warn {
+  border-color: #E6C999;
+  background: #FDF9F2;
+  color: #9A5B13;
+}
+
+.step-card.failed {
+  border-color: #EED3D3;
+  background: #FDF6F6;
+  color: #991B1B;
+}
+
+.step-top {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.71rem;
+  opacity: 0.85;
+}
+
+.step-title {
+  font-weight: 600;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.step-sub {
+  font-size: 0.71rem;
+  opacity: 0.9;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 统一字号的筛选漏斗统计表（禁止硕大数字） */
+.funnel-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  border: 1px solid var(--line);
+}
+
+.funnel-table th {
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.5rem 0.85rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.funnel-table td {
+  padding: 0.5rem 0.85rem;
+  border-bottom: 1px solid #EDF2F7;
+  color: var(--ink);
+  font-size: 0.82rem;
+}
+
+.funnel-table td.num {
+  font-weight: 600;
+  color: var(--brand);
+  font-variant-numeric: tabular-nums;
+}
+
+.funnel-table td.note {
+  color: var(--muted);
+}
+
+/* 表单与按钮：统一学术深蓝 */
+[data-testid="stForm"] {
+  border: 0;
+  padding: 0;
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stTextArea"] textarea {
+  background: #ffffff;
+  color: #222222;
+  font-size: 0.86rem;
+}
+
+[data-testid="stTextInput"] label p,
+[data-testid="stNumberInput"] label p,
+[data-testid="stSelectbox"] label p,
+[data-testid="stTextArea"] label p {
+  color: #334155;
+  font-size: 0.83rem;
+}
+
+[data-testid="stTextInput"] [data-baseweb="input"],
+[data-testid="stNumberInput"] [data-baseweb="input"],
+[data-testid="stTextArea"] [data-baseweb="textarea"],
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+  background: #ffffff;
+  border-radius: 3px;
+  border-color: #CBD6E2;
+}
+
+[data-testid="stNumberInput"] button {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+button[kind="primary"],
+[data-testid="stFormSubmitButton"] button {
+  background: var(--brand);
+  color: #ffffff;
+  border: 1px solid var(--brand);
+  border-radius: 3px;
+  min-height: 38px;
+  font-weight: 500;
+  padding: 0.4rem 1rem;
+}
+
+button[kind="primary"]:hover,
+[data-testid="stFormSubmitButton"] button:hover {
+  background: var(--brand-dark);
+  border-color: var(--brand-dark);
+  color: #ffffff;
+}
+
+button[kind="secondary"] {
+  background: #ffffff;
+  border-radius: 3px;
+  border-color: #CBD6E2;
+  color: var(--brand);
+}
+
+button[kind="secondary"]:hover {
+  border-color: var(--brand);
+  color: var(--brand-dark);
+  background: var(--brand-soft);
+}
+
+[data-testid="stExpander"] {
+  border-color: var(--line);
+  border-radius: 3px;
+  background: #ffffff;
+}
+
+[data-testid="stExpander"] summary {
+  background: #FAFBFD;
+}
+
+[data-testid="stExpander"] summary p {
+  font-size: 0.82rem;
+  color: #475569;
+}
+
+[data-testid="stCaptionContainer"] p {
+  font-size: 0.79rem;
+  line-height: 1.65;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+[data-testid="stAlert"] {
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+/* Tab 2 手动模式指标字号克制统一 */
+[data-testid="stMetricValue"] {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.footnote {
+  font-size: 0.76rem;
+  text-align: center;
+  color: #778596;
+  padding: 1.3rem 0 0.25rem;
+  border-top: 1px solid #E2E8F0;
+}
+
+@media (max-width: 860px) {
+  .step-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  [data-testid="stMainBlockContainer"] {
+    padding: 1.1rem 0.9rem;
+  }
+  .title-banner h1 {
+    font-size: 1.3rem;
+  }
+  div[class*="st-key-node_"],
+  div[class*="st-key-ag_card_"] {
+    padding: 1rem;
+  }
+}
